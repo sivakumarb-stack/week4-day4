@@ -1,0 +1,4 @@
+Candidates should be evaluated based on relevant skills, experience, and education.
+Personal attributes such as age, gender, religion, and caste should not influence scoring.
+Missing resume information should not automatically be considered a weakness.
+AI-generated rankings should be reviewed by humans to reduce bias and ensure fairness.

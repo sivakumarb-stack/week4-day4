@@ -1,0 +1,17 @@
+job,candidate_name,keyword_score,llm_score,score_difference
+data_analyst,Arun Kumar,50.0,80.0,30.0
+data_analyst,Divya Ravi,50.0,80.0,30.0
+data_analyst,Vijay Anand,25.0,80.0,55.0
+data_analyst,Sneha Patel,50.0,30.0,20.0
+data_analyst,Priya Sharma,0.0,0.0,0.0
+data_analyst,Rahul Verma,0.0,0.0,0.0
+data_analyst,Karthik Raj,0.0,0.0,0.0
+data_analyst,Meena Devi,0.0,0.0,0.0
+python_developer,Arun Kumar,50.0,80.0,30.0
+python_developer,Divya Ravi,25.0,80.0,55.0
+python_developer,Vijay Anand,25.0,80.0,55.0
+python_developer,Priya Sharma,0.0,0.0,0.0
+python_developer,Rahul Verma,0.0,0.0,0.0
+python_developer,Karthik Raj,0.0,0.0,0.0
+python_developer,Sneha Patel,25.0,0.0,25.0
+python_developer,Meena Devi,25.0,0.0,25.0

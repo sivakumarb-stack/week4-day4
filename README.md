@@ -59,3 +59,44 @@ python First_Half/bonus.py
 ## Conclusion
 Example-based prompting improved evidence extraction
 and reduced unsupported evidence in the tested resumes.
+
+## Second Half - Resume Validation and Job Matching
+
+### Task 1 - Structured Output Validation
+- Pydantic schema validation
+- Automatic retry mechanism
+- Token usage tracking
+- Empty and messy resume testing
+
+### Task 2 - Resume Job Matching
+- 8 resumes matched against 2 job descriptions
+- 16 successful matching operations
+- Candidate scoring and ranking
+- Consistency testing for 16 combinations
+
+### Bonus - Keyword vs LLM Matching
+- Keyword-based scoring
+- LLM-based scoring
+- 16 score comparisons
+- Fairness considerations
+
+### Output Files
+- validation_results.json
+- matching_results.json
+- consistency_results.json
+- candidate_ranking.csv
+- keyword_comparison.csv
+
+### How to Run Second Half
+
+```bash
+python Second_Half/task_1.py
+python Second_Half/task_2.py
+python Second_Half/bonus.py
+```
+
+### Conclusion
+The project demonstrates structured output validation,
+resume matching, consistency testing, and keyword-based
+versus LLM-based scoring. Human review is recommended
+to ensure accuracy and fairness.

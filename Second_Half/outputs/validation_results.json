@@ -1,0 +1,70 @@
+[
+    {
+        "resume": "empty_resume.txt",
+        "status": "failed",
+        "error": "Extraction failed after 3 attempts",
+        "logs": [
+            {
+                "attempt": 1,
+                "input_tokens": 243,
+                "output_tokens": 133,
+                "total_tokens": 376,
+                "status": "failed",
+                "error": "6 validation errors for ResumeData\ncandidate_name\n  Field required [type=missing, input_value={'ResumeData': {'candidat...-time job at ABC Inc']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nskills\n  Field required [type=missing, input_value={'ResumeData': {'candidat...-time job at ABC Inc']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nyears_of_experience\n  Field required [type=missing, input_value={'ResumeData': {'candidat...-time job at ABC Inc']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\neducation\n  Field required [type=missing, input_value={'ResumeData': {'candidat...-time job at ABC Inc']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nstrengths\n  Field required [type=missing, input_value={'ResumeData': {'candidat...-time job at ABC Inc']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ngaps\n  Field required [type=missing, input_value={'ResumeData': {'candidat...-time job at ABC Inc']}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+            },
+            {
+                "attempt": 2,
+                "input_tokens": 600,
+                "output_tokens": 92,
+                "total_tokens": 692,
+                "status": "failed",
+                "error": "Empty resume"
+            },
+            {
+                "attempt": 3,
+                "input_tokens": 623,
+                "output_tokens": 98,
+                "total_tokens": 721,
+                "status": "failed",
+                "error": "Empty resume"
+            }
+        ]
+    },
+    {
+        "resume": "messy_resume.txt",
+        "status": "success",
+        "data": {
+            "candidate_name": "Arun Kumar",
+            "skills": [
+                "Python",
+                "SQL",
+                "Git"
+            ],
+            "years_of_experience": 2.0,
+            "education": [
+                "BE CSE"
+            ],
+            "strengths": [
+                "Problem Solving"
+            ],
+            "gaps": []
+        },
+        "logs": [
+            {
+                "attempt": 1,
+                "input_tokens": 289,
+                "output_tokens": 68,
+                "total_tokens": 357,
+                "status": "failed",
+                "error": "6 validation errors for ResumeData\ncandidate_name\n  Field required [type=missing, input_value={'ResumeData': {'candidat... Solving'], 'gaps': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nskills\n  Field required [type=missing, input_value={'ResumeData': {'candidat... Solving'], 'gaps': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nyears_of_experience\n  Field required [type=missing, input_value={'ResumeData': {'candidat... Solving'], 'gaps': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\neducation\n  Field required [type=missing, input_value={'ResumeData': {'candidat... Solving'], 'gaps': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\nstrengths\n  Field required [type=missing, input_value={'ResumeData': {'candidat... Solving'], 'gaps': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing\ngaps\n  Field required [type=missing, input_value={'ResumeData': {'candidat... Solving'], 'gaps': []}}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/missing"
+            },
+            {
+                "attempt": 2,
+                "input_tokens": 651,
+                "output_tokens": 60,
+                "total_tokens": 711,
+                "status": "success"
+            }
+        ]
+    }
+]

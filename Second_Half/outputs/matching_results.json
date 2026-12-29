@@ -1,0 +1,261 @@
+[
+    {
+        "job": "data_analyst",
+        "candidate_name": "Arun Kumar",
+        "score": 80.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Pandas"
+        ],
+        "missing_skills": [
+            "Machine Learning"
+        ],
+        "reasoning": "The candidate has experience in Python, SQL, and Pandas, which are all required skills for the Data Analyst position. The candidate also has a Computer Science degree, which is a related field. The candidate is missing experience in Machine Learning, which is a required skill for the position.",
+        "rank": 1
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Divya Ravi",
+        "score": 80.0,
+        "matched_skills": [
+            "Python",
+            "Pandas"
+        ],
+        "missing_skills": [
+            "SQL",
+            "Excel",
+            "Power BI"
+        ],
+        "reasoning": "The candidate has experience in Python and Pandas, which are required skills for the Data Analyst position. The candidate also has a Computer Science degree, which is a relevant education for the role. The candidate is missing experience in SQL, Excel, and Power BI, which are also required skills for the position.",
+        "rank": 2
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Vijay Anand",
+        "score": 80.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Pandas"
+        ],
+        "missing_skills": [
+            "NLP",
+            "LangChain"
+        ],
+        "reasoning": "The candidate has relevant skills (Python, SQL, Excel, Pandas) that match the required skills for the Data Analyst position. The candidate has 3 years of experience, which is within the required range of 1-3 years. The candidate has a Computer Science or related degree, which is a requirement for the position. The candidate has additional skills (ME CSE) that are not explicitly required but are relevant to the role.",
+        "rank": 3
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Sneha Patel",
+        "score": 30.0,
+        "matched_skills": [
+            "SQL",
+            "Excel"
+        ],
+        "missing_skills": [
+            "Python",
+            "Pandas",
+            "Tableau"
+        ],
+        "reasoning": "The candidate has experience in 1-3 years and has a Computer Science or related degree, which aligns with the required skills of Python, SQL, Excel, and Pandas. However, the candidate lacks experience in Python, Pandas, and Tableau, which are also required skills. The education is related to Computer Science, which is a prerequisite for the job, but it does not cover the specific skills required.",
+        "rank": 4
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Priya Sharma",
+        "score": 0.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Pandas"
+        ],
+        "missing_skills": [
+            "Java",
+            "Spring Boot",
+            "MySQL"
+        ],
+        "reasoning": "The candidate has relevant skills (Python, SQL, Excel, Pandas) that are required by the job, but lacks experience and education that are not explicitly required by the job description.",
+        "rank": 5
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Rahul Verma",
+        "score": 0.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Pandas"
+        ],
+        "missing_skills": [
+            "React",
+            "JavaScript",
+            "HTML",
+            "CSS"
+        ],
+        "reasoning": "The candidate has experience in Python, SQL, Excel, and Pandas, which are required skills for the Data Analyst position. However, they lack experience in React, JavaScript, HTML, and CSS, which are not required skills but are relevant to the job description.",
+        "rank": 6
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Karthik Raj",
+        "score": 0.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Pandas"
+        ],
+        "missing_skills": [
+            "AWS",
+            "Docker",
+            "Linux"
+        ],
+        "reasoning": "The candidate has relevant skills (Python, SQL, Excel, Pandas) that are required by the job, but lacks skills that are not required (AWS, Docker, Linux). The education is related to Computer Science, which is not explicitly stated as a requirement but is a strong indicator of the candidate's background in data analysis.",
+        "rank": 7
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Meena Devi",
+        "score": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Python",
+            "SQL",
+            "Excel",
+            "Pandas"
+        ],
+        "reasoning": "The candidate's resume does not match the required skills for the Data Analyst position. The candidate lacks skills in Python, SQL, Excel, and Pandas, which are essential for the job. The education mentioned is in Computer Science, which is related but does not cover the specific skills needed for the Data Analyst role.",
+        "rank": 8
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Arun Kumar",
+        "score": 80.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Flask"
+        ],
+        "missing_skills": [
+            "Git"
+        ],
+        "reasoning": "The candidate has experience in Python, SQL, and Flask, which are all required skills for the Python Developer position. The candidate also has a Computer Science degree, which is a relevant education for a Python Developer. The candidate is missing Git, which is a required skill for the position.",
+        "rank": 1
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Divya Ravi",
+        "score": 80.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Flask",
+            "Git"
+        ],
+        "missing_skills": [
+            "Pandas",
+            "Power BI"
+        ],
+        "reasoning": "The candidate has relevant skills (Python, SQL, Flask, Git) that are required by the job, and has experience (1-3 years) and education (MSc CS) that align with the job requirements.",
+        "rank": 2
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Vijay Anand",
+        "score": 80.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Flask",
+            "Git"
+        ],
+        "missing_skills": [
+            "NLP",
+            "LangChain"
+        ],
+        "reasoning": "The candidate has relevant skills (Python, SQL, Flask, Git) that match the required skills of the job. The candidate has 3 years of experience, which is within the required range of 1-3 years. The candidate has a Computer Science or related degree, which is within the required education level of a Computer Science or related degree. The candidate has additional skills (NLP, LangChain) that are not required but are relevant to the job.",
+        "rank": 3
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Priya Sharma",
+        "score": 0.0,
+        "matched_skills": [
+            "Python",
+            "SQL",
+            "Flask",
+            "Git"
+        ],
+        "missing_skills": [
+            "Java",
+            "Spring Boot",
+            "MySQL"
+        ],
+        "reasoning": "The candidate has experience in Python, SQL, Flask, and Git, which are required skills for the job. However, they lack experience in Java, Spring Boot, and MySQL, which are not required skills but are related to the job.",
+        "rank": 4
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Rahul Verma",
+        "score": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Python",
+            "SQL",
+            "Flask",
+            "Git"
+        ],
+        "reasoning": "The candidate's skills do not match the required skills for the Python Developer position. The education is also not related to the job description.",
+        "rank": 5
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Karthik Raj",
+        "score": 0.0,
+        "matched_skills": [],
+        "missing_skills": [
+            "Python",
+            "SQL",
+            "Flask",
+            "Git"
+        ],
+        "reasoning": "The candidate's resume does not match the required skills for the Python Developer position. The candidate has experience in AWS, Docker, and Linux, but lacks the necessary skills for the Python Developer role. The education is in Computer Science, which is related but not directly relevant to the job requirements.",
+        "rank": 6
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Sneha Patel",
+        "score": 0.0,
+        "matched_skills": [
+            "SQL",
+            "Flask"
+        ],
+        "missing_skills": [
+            "Python",
+            "Git"
+        ],
+        "reasoning": "The candidate has experience in Python and SQL, which are required skills for the job. However, they lack experience in Python, Git, and Flask, which are also required skills. The candidate has a Computer Science degree, which is related to the job, but does not match the specific job title of Python Developer.",
+        "rank": 7
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Meena Devi",
+        "score": 0.0,
+        "matched_skills": [
+            "Python",
+            "Git"
+        ],
+        "missing_skills": [
+            "SQL",
+            "Flask",
+            "Software Testing"
+        ],
+        "reasoning": "The candidate has experience in C++ and Git, which are not required skills for the Python Developer position. The candidate's education is in Computer Science, which is not related to the Python Developer role. The candidate lacks experience in SQL, Flask, and Software Testing, which are required skills for the position.",
+        "rank": 8
+    }
+]

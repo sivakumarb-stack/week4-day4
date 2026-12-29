@@ -1,0 +1,162 @@
+[
+    {
+        "job": "data_analyst",
+        "candidate_name": "Arun Kumar",
+        "scores": [
+            80.0,
+            80.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Priya Sharma",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Rahul Verma",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Divya Ravi",
+        "scores": [
+            80.0,
+            80.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Karthik Raj",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Sneha Patel",
+        "scores": [
+            30.0,
+            40.0
+        ],
+        "score_difference": 10.0,
+        "consistent": false
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Vijay Anand",
+        "scores": [
+            80.0,
+            80.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "data_analyst",
+        "candidate_name": "Meena Devi",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Arun Kumar",
+        "scores": [
+            80.0,
+            80.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Priya Sharma",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Rahul Verma",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Divya Ravi",
+        "scores": [
+            80.0,
+            80.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Karthik Raj",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Sneha Patel",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Vijay Anand",
+        "scores": [
+            80.0,
+            80.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    },
+    {
+        "job": "python_developer",
+        "candidate_name": "Meena Devi",
+        "scores": [
+            0.0,
+            0.0
+        ],
+        "score_difference": 0.0,
+        "consistent": true
+    }
+]

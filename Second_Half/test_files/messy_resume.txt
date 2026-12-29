@@ -1,0 +1,7 @@
+
+    NAME::: Arun Kumar
+    SKILLS -- Python, SQL, Git
+    EXPERIENCE::: 2 years
+    EDUCATION -- BE CSE
+    STRENGTHS -- Problem Solving
+    
