@@ -1,0 +1,171 @@
+[
+    {
+        "resume": "resume_01.pdf",
+        "extracted_data": {
+            "candidate_name": "Arun Kumar",
+            "skills": [
+                "Python",
+                "SQL",
+                "Machine Learning"
+            ],
+            "years_of_experience": 2,
+            "education": [
+                "BE CSE"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    },
+    {
+        "resume": "resume_02.pdf",
+        "extracted_data": {
+            "candidate_name": "Priya Sharma",
+            "skills": [
+                "Java",
+                "Spring Boot",
+                "MySQL"
+            ],
+            "years_of_experience": 3,
+            "education": [
+                "BTech IT"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    },
+    {
+        "resume": "resume_03.pdf",
+        "extracted_data": {
+            "candidate_name": "Rahul Verma",
+            "skills": [
+                "React",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "years_of_experience": 1,
+            "education": [
+                "BSc CS"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    },
+    {
+        "resume": "resume_04.pdf",
+        "extracted_data": {
+            "candidate_name": "Divya Ravi",
+            "skills": [
+                "Python",
+                "Pandas",
+                "Power BI"
+            ],
+            "years_of_experience": 2,
+            "education": [
+                "MSc CS"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    },
+    {
+        "resume": "resume_05.txt",
+        "extracted_data": {
+            "candidate_name": "Karthik Raj",
+            "skills": [
+                "AWS",
+                "Docker",
+                "Linux"
+            ],
+            "years_of_experience": 4,
+            "education": [
+                "BE ECE"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    },
+    {
+        "resume": "resume_06.txt",
+        "extracted_data": {
+            "candidate_name": "Sneha Patel",
+            "skills": [
+                "Excel",
+                "SQL",
+                "Tableau"
+            ],
+            "years_of_experience": 1,
+            "education": [
+                "BCA"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    },
+    {
+        "resume": "resume_07.txt",
+        "extracted_data": {
+            "candidate_name": "Vijay Anand",
+            "skills": [
+                "Python",
+                "NLP",
+                "LangChain"
+            ],
+            "years_of_experience": 3,
+            "education": [
+                "ME CSE"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    },
+    {
+        "resume": "resume_08.txt",
+        "extracted_data": {
+            "candidate_name": "Meena Devi",
+            "skills": [
+                "C++",
+                "Git",
+                "Software Testing"
+            ],
+            "years_of_experience": null,
+            "education": [
+                "BE IT"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": []
+        }
+    }
+]

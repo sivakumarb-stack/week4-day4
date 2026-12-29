@@ -1,0 +1,11 @@
+RESUME
+
+Candidate Name: Karthik Raj
+
+Education: BE ECE
+
+Skills: AWS, Docker, Linux
+
+Years of Experience: 4
+
+Strengths: Communication, Teamwork, Problem Solving

@@ -1,0 +1,11 @@
+RESUME
+
+Candidate Name: Vijay Anand
+
+Education: ME CSE
+
+Skills: Python, NLP, LangChain
+
+Years of Experience: 3
+
+Strengths: Communication, Teamwork, Problem Solving
