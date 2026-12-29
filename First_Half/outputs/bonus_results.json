@@ -1,0 +1,335 @@
+[
+    {
+        "resume": "resume_01.pdf",
+        "extracted_data": {
+            "candidate_name": "Arun Kumar",
+            "skills": [
+                "Python",
+                "SQL",
+                "Machine Learning"
+            ],
+            "years_of_experience": 2,
+            "education": [
+                "BE CSE"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "Python",
+                    "evidence": "Python is a high-level programming language that is widely used for web development, data analysis, and automation scripts.",
+                    "verified": false
+                },
+                {
+                    "skill": "SQL",
+                    "evidence": "SQL stands for Structured Query Language, which is used for managing and retrieving data from relational databases.",
+                    "verified": false
+                },
+                {
+                    "skill": "Machine Learning",
+                    "evidence": "Machine Learning is a subset of Artificial Intelligence that focuses on developing algorithms that can learn from and make predictions on data.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    },
+    {
+        "resume": "resume_02.pdf",
+        "extracted_data": {
+            "candidate_name": "Priya Sharma",
+            "skills": [
+                "Java",
+                "Spring Boot",
+                "MySQL"
+            ],
+            "years_of_experience": 3,
+            "education": [
+                "BTech IT"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "Java",
+                    "evidence": "Java is a programming language that is widely used for developing applications.",
+                    "verified": false
+                },
+                {
+                    "skill": "Spring Boot",
+                    "evidence": "Spring Boot is a Java-based framework that simplifies the development of Java-based applications.",
+                    "verified": false
+                },
+                {
+                    "skill": "MySQL",
+                    "evidence": "MySQL is a relational database management system that is commonly used for storing and managing data.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    },
+    {
+        "resume": "resume_03.pdf",
+        "extracted_data": {
+            "candidate_name": "Rahul Verma",
+            "skills": [
+                "React",
+                "JavaScript",
+                "HTML",
+                "CSS"
+            ],
+            "years_of_experience": 1,
+            "education": [
+                "BSc CS"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "React",
+                    "evidence": "React is a JavaScript library for building user interfaces.",
+                    "verified": false
+                },
+                {
+                    "skill": "JavaScript",
+                    "evidence": "JavaScript is a programming language used for client-side web development.",
+                    "verified": false
+                },
+                {
+                    "skill": "HTML",
+                    "evidence": "HTML is a markup language used for structuring and presenting content on the web.",
+                    "verified": false
+                },
+                {
+                    "skill": "CSS",
+                    "evidence": "CSS is a styling language used for describing the look and formatting of a document written in HTML.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    },
+    {
+        "resume": "resume_04.pdf",
+        "extracted_data": {
+            "candidate_name": "Divya Ravi",
+            "skills": [
+                "Python",
+                "Pandas",
+                "Power BI"
+            ],
+            "years_of_experience": 2,
+            "education": [
+                "MSc CS"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "Python",
+                    "evidence": "Python is a high-level programming language that is widely used for web development, data analysis, and automation scripts.",
+                    "verified": false
+                },
+                {
+                    "skill": "Pandas",
+                    "evidence": "Pandas is a library for data manipulation and analysis in Python. It provides data structures and data operations for manipulating numerical data.",
+                    "verified": false
+                },
+                {
+                    "skill": "Power BI",
+                    "evidence": "Power BI is a business analytics service that allows users to create, share, and improve their business intelligence experiences on the web.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    },
+    {
+        "resume": "resume_05.txt",
+        "extracted_data": {
+            "candidate_name": "Karthik Raj",
+            "skills": [
+                "AWS",
+                "Docker",
+                "Linux"
+            ],
+            "years_of_experience": 4,
+            "education": [
+                "BE ECE"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "AWS",
+                    "evidence": "AWS is a cloud computing platform that provides scalable and reliable infrastructure for hosting and managing applications.",
+                    "verified": false
+                },
+                {
+                    "skill": "Docker",
+                    "evidence": "Docker is a containerization platform that allows developers to package applications and their dependencies into lightweight, portable containers.",
+                    "verified": false
+                },
+                {
+                    "skill": "Linux",
+                    "evidence": "Linux is an open-source operating system that provides a Unix-like environment for running applications.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    },
+    {
+        "resume": "resume_06.txt",
+        "extracted_data": {
+            "candidate_name": "Sneha Patel",
+            "skills": [
+                "Excel",
+                "SQL",
+                "Tableau"
+            ],
+            "years_of_experience": 1,
+            "education": [
+                "BCA"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "Excel",
+                    "evidence": "Excel is a powerful tool for data analysis and reporting.",
+                    "verified": false
+                },
+                {
+                    "skill": "SQL",
+                    "evidence": "SQL is used for querying and managing databases.",
+                    "verified": false
+                },
+                {
+                    "skill": "Tableau",
+                    "evidence": "Tableau is used for creating interactive data visualizations.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    },
+    {
+        "resume": "resume_07.txt",
+        "extracted_data": {
+            "candidate_name": "Vijay Anand",
+            "skills": [
+                "Python",
+                "NLP",
+                "LangChain"
+            ],
+            "years_of_experience": 3,
+            "education": [
+                "ME CSE"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "Python",
+                    "evidence": "Python is a high-level programming language widely used for web development, data analysis, and automation scripts.",
+                    "verified": false
+                },
+                {
+                    "skill": "NLP",
+                    "evidence": "Natural Language Processing (NLP) is a subfield of artificial intelligence that focuses on the interaction between computers and humans using natural language.",
+                    "verified": false
+                },
+                {
+                    "skill": "LangChain",
+                    "evidence": "LangChain is a Python library for building and deploying language models, which is a key component in the LangChain ecosystem.",
+                    "verified": false
+                },
+                {
+                    "skill": "Communication",
+                    "evidence": "Effective communication is crucial in all aspects of work, including project management, team collaboration, and client interactions.",
+                    "verified": false
+                },
+                {
+                    "skill": "Teamwork",
+                    "evidence": "Teamwork is essential for achieving common goals, solving complex problems, and delivering high-quality results in a collaborative environment.",
+                    "verified": false
+                },
+                {
+                    "skill": "Problem Solving",
+                    "evidence": "Problem-solving skills are vital for identifying issues, analyzing situations, and finding effective solutions to improve processes and outcomes.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    },
+    {
+        "resume": "resume_08.txt",
+        "extracted_data": {
+            "candidate_name": "Meena Devi",
+            "skills": [
+                "C++",
+                "Git",
+                "Software Testing"
+            ],
+            "years_of_experience": null,
+            "education": [
+                "BE IT"
+            ],
+            "strengths": [
+                "Communication",
+                "Teamwork",
+                "Problem Solving"
+            ],
+            "gaps": [],
+            "skill_evidence": [
+                {
+                    "skill": "C++",
+                    "evidence": "C++ is a powerful programming language used for developing software applications.",
+                    "verified": false
+                },
+                {
+                    "skill": "Git",
+                    "evidence": "Git is a version control system used for tracking changes in source code during software development.",
+                    "verified": false
+                },
+                {
+                    "skill": "Software Testing",
+                    "evidence": "Software testing is an essential part of the software development process, ensuring the quality and reliability of the software.",
+                    "verified": false
+                }
+            ]
+        },
+        "all_evidence_verified": false
+    }
+]
